@@ -48,6 +48,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Allow uploaded Pages artifact metadata to settle
+        run: sleep 60
       - name: Deploy public Pages site
         id: deploy
         uses: actions/deploy-pages@v4
